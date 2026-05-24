@@ -1,2 +1,2 @@
 # Multiblocky
-Custom our own multiblock machines not only the outside but also the interface-side
+Custom your own multiblock machines not only the outside but also the interface-side
