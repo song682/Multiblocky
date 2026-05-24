@@ -35,6 +35,6 @@ forge*changelog.txt
 
 # Files from Forge MDK
 ActuallyAdditions-1.7.10
-ModularMachinery
 CraftTweaker-legacy
 MixinModernCreateWorldLegacy.java
+ModularMachinery
