@@ -1,0 +1,41 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# Build Things
+libs
+ActuallyAdditions-1.7.10
+ModularMachinery
+
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+.qoder
+idea
+
+# gradle
+build
+.gradle
+
+# minecraft
+minecraft
+eclipse
+run
+
+# Files from Forge MDK
+forge*changelog.txt
+
+# Files from Forge MDK
+ActuallyAdditions-1.7.10
+ModularMachinery
+CraftTweaker-legacy
+BLUEPRINT_BINDING_GUIDE.md
+MixinModernCreateWorldLegacy.java

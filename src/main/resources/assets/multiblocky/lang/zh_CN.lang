@@ -1,0 +1,70 @@
+# GUI Button Text
+gui.button.start=启动
+gui.button.stop=停止
+gui.button.tooltip.start=点击启动
+gui.button.tooltip.stop=点击停止
+
+# GUI Status
+gui.machine.unformed=结构未完成
+gui.machine.formed=结构已完成
+
+# GUI Tooltips
+gui.tooltip.energy.generating=发电中：%d RF/t
+gui.tooltip.energy.stored=%d / %d RF
+gui.tooltip.progress=进度：%d%%
+gui.tooltip.structure.formed=结构：已完成
+gui.tooltip.structure.incomplete=结构：未完成
+
+# Chat Messages
+chat.binding_stick.need_blueprint=§c需要先在背包中持有已绑定的蓝图！
+chat.binding_stick.blueprint_not_bound=§c蓝图未绑定任何机器！
+chat.binding_stick.only_controller=§c只能对机器控制器使用！
+chat.binding_stick.already_bound=§c该控制器已经绑定！
+chat.binding_stick.definition_not_found=§c蓝图绑定的机器定义不存在！
+chat.binding_stick.missing_catalyst=§c缺少催化剂：§e%s
+chat.binding_stick.cannot_consume=§c无法消耗催化剂！
+chat.binding_stick.success=§a成功绑定机器：§e%s
+chat.binding_stick.pos1_selected=已选择在 (%d, %d, %d) 的方块（起点）
+chat.binding_stick.pos2_selected=已选择在 (%d, %d, %d) 的方块（终点）
+chat.binding_stick.selection_reset=选择已重置，新起点：(%d, %d, %d)
+chat.binding_stick.no_selection=请先选择两个角点来定义选区
+
+chat.blueprint.bound=§a蓝图已绑定：§e%s §a(%s)
+
+# Item Tooltips
+item.binding_stick.usage=§7用途：
+item.binding_stick.step1=§71. 右键第一个角点方块
+item.binding_stick.step2=§72. 右键第二个角点方块
+item.binding_stick.step3=§73. Shift+右键机器控制器打开蓝图创建界面
+
+item.blueprint.bound_machine=§7已绑定机器：§e%s
+item.blueprint.id=§7ID：§8%s
+item.blueprint.need_catalyst=§7需要催化剂：§e%s x%d
+item.blueprint.unbound=§7未绑定 - 右键点击机器控制器绑定
+
+# GUI Dynamic Text
+gui.text.energy_unit=RF
+gui.text.generator=发电机
+
+# Items
+item.multiblocky.blue_print.name=蓝图
+item.multiblocky.binding_stick.name=绑定棒
+
+# GUI Blueprint Creator
+gui.blueprint_creator.title=创建蓝图
+gui.blueprint_creator.name_label=自定义该多方块机器名称：
+gui.slot.catalyst=催化剂（可选）
+gui.slot.paper=纸
+gui.slot.blue_dye=蓝色染料
+gui.slot.lapis_lazuli=青金石
+gui.slot.blueprint=蓝图
+
+# Tile Entities
+tile.multiblocky.machine_controller.name=机器控制器
+tile.multiblocky.item_input.name=物品输入口
+tile.multiblocky.item_output.name=物品输出口
+tile.multiblocky.fluid_input.name=流体输入口
+tile.multiblocky.fluid_output.name=流体输出口
+tile.multiblocky.energy_input.name=能量输入口
+tile.multiblocky.energy_output.name=能量输出口
+tile.multiblocky.machine_casing.name=机器外壳

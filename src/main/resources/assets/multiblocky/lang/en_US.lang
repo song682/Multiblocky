@@ -1,0 +1,70 @@
+# GUI Button Text
+gui.button.start=Start
+gui.button.stop=Stop
+gui.button.tooltip.start=Click to Start
+gui.button.tooltip.stop=Click to Stop
+
+# GUI Status
+gui.machine.unformed=Structure Incomplete
+gui.machine.formed=Structure Formed
+
+# GUI Tooltips
+gui.tooltip.energy.generating=Generating: %d RF/t
+gui.tooltip.energy.stored=%d / %d RF
+gui.tooltip.progress=Progress: %d%%
+gui.tooltip.structure.formed=Structure: Formed
+gui.tooltip.structure.incomplete=Structure: Incomplete
+
+# Chat Messages
+chat.binding_stick.need_blueprint=§cNeed to hold a bound blueprint in inventory first!
+chat.binding_stick.blueprint_not_bound=§cBlueprint is not bound to any machine!
+chat.binding_stick.only_controller=§cCan only be used on Machine Controller!
+chat.binding_stick.already_bound=§cThis controller is already bound!
+chat.binding_stick.definition_not_found=§cMachine definition bound by blueprint does not exist!
+chat.binding_stick.missing_catalyst=§cMissing catalyst: §e%s
+chat.binding_stick.cannot_consume=§cCannot consume catalyst!
+chat.binding_stick.success=§aSuccessfully bound machine: §e%s
+chat.binding_stick.pos1_selected=Selected block at (%d, %d, %d) (Pos 1)
+chat.binding_stick.pos2_selected=Selected block at (%d, %d, %d) (Pos 2)
+chat.binding_stick.selection_reset=Selection reset, new Pos 1: (%d, %d, %d)
+chat.binding_stick.no_selection=Please select two corner blocks to define the region first
+
+chat.blueprint.bound=§aBlueprint bound: §e%s §a(%s)
+
+# Item Tooltips
+item.binding_stick.usage=§7Usage:
+item.binding_stick.step1=§71. Right-click first corner block
+item.binding_stick.step2=§72. Right-click second corner block
+item.binding_stick.step3=§73. Shift+Right-click machine controller to open blueprint creator
+
+item.blueprint.bound_machine=§7Bound Machine: §e%s
+item.blueprint.id=§7ID: §8%s
+item.blueprint.need_catalyst=§7Requires Catalyst: §e%s x%d
+item.blueprint.unbound=§7Unbound - Right-click on Machine Controller to bind
+
+# GUI Dynamic Text
+gui.text.energy_unit=RF
+gui.text.generator=Generator
+
+# Items
+item.multiblocky.blue_print.name=Blueprint
+item.multiblocky.binding_stick.name=Binding Stick
+
+# GUI Blueprint Creator
+gui.blueprint_creator.title=Create Blueprint
+gui.blueprint_creator.name_label=Customize Multi-block Machine Name:
+gui.slot.catalyst=Catalyst (Optional)
+gui.slot.paper=Paper
+gui.slot.blue_dye=Blue Dye
+gui.slot.lapis_lazuli=Lapis Lazuli
+gui.slot.blueprint=Blueprint
+
+# Tile Entities
+tile.multiblocky.machine_controller.name=Machine Controller
+tile.multiblocky.item_input.name=Item Input Port
+tile.multiblocky.item_output.name=Item Output Port
+tile.multiblocky.fluid_input.name=Fluid Input Port
+tile.multiblocky.fluid_output.name=Fluid Output Port
+tile.multiblocky.energy_input.name=Energy Input Port
+tile.multiblocky.energy_output.name=Energy Output Port
+tile.multiblocky.machine_casing.name=Machine Casing
